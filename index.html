@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alexander Sichitiu | Systems analysis portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/garden.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to introduction</a>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="identity" href="./index.html" aria-label="Alexander Sichitiu, home">
+        <span class="monogram" aria-hidden="true">AS</span>
+        Alexander Sichitiu
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container" tabindex="-1">
+    <section class="hero" aria-labelledby="intro">
+      <div class="intro-copy">
+        <p class="discipline">Systems analysis</p>
+        <h1 id="intro">I build tools that make <em>life easier.</em></h1>
+        <p class="description">I’m Alex, an Information Science student at UNC interested in solutions engineering. I like figuring out what someone needs and building a tool that makes their day easier.</p>
+        <div class="hero-actions">
+          <a class="action primary" href="#work">Explore the case study</a>
+          <a class="action" href="#about">About me</a>
+        </div>
+      </div>
+      <img class="portrait" src="images/alexander-unc.jpg" width="1080" height="1440"
+           alt="Alexander Sichitiu wearing a blue UNC hoodie and a fuzzy pink hat in front of shelves of colorful hats.">
+    </section>
+    <section id="work" class="section feature" aria-labelledby="garden-title">
+      <div>
+        <p class="discipline">Featured work</p>
+        <p class="project-type">Pepper Garden Tracker · Design concept</p>
+        <h2 id="garden-title">Which peppers should we pick before the weather turns?</h2>
+        <p>My dad and I started growing peppers together because we both love spicy food. We grow Carolina Reapers, habaneros, ghost peppers, chilies, and bell peppers.</p>
+        <p>We’ve lost peppers to freezes and storms. I chose to put the forecast beside picking readiness because that’s the decision my dad and I face. I used AI to help build the preview.</p>
+      </div>
+      <div class="garden-preview">
+        <div class="preview-heading"><h3>Pepper Garden Tracker</h3><span>Sample data</span></div>
+        <div class="view-controls" role="group" aria-label="Garden preview views" hidden>
+          <button type="button" aria-controls="overview" aria-pressed="true">Garden overview</button>
+          <button type="button" aria-controls="harvest" aria-pressed="false">Harvest log</button>
+        </div>
+        <div id="overview" role="region" aria-label="Garden overview, sample data">
+          <p class="forecast"><strong>Tonight’s forecast</strong>Low of 30°F. Freeze expected after midnight.</p>
+          <table>
+            <caption>Picking readiness</caption>
+            <thead><tr><th scope="col">Variety</th><th scope="col">Stage</th><th scope="col">To pick</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Habanero</th><td>Ripe</td><td><strong>8 ready</strong></td></tr>
+              <tr><th scope="row">Bell pepper</th><td>Ripe</td><td><strong>3 ready</strong></td></tr>
+              <tr><th scope="row">Carolina Reaper</th><td>Flowering</td><td>None yet</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div id="harvest" role="region" aria-label="Harvest log, sample data">
+          <table>
+            <caption>Recent harvests</caption>
+            <thead><tr><th scope="col">Date</th><th scope="col">Variety</th><th scope="col">Picked</th></tr></thead>
+            <tbody>
+              <tr><td>Oct 24</td><td>Ghost pepper</td><td>5</td></tr>
+              <tr><td>Oct 20</td><td>Habanero</td><td>6</td></tr>
+              <tr><td>Oct 18</td><td>Chili</td><td>12</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="section project-row" aria-labelledby="redactor-title">
+      <div>
+        <p class="discipline">Completed project</p>
+        <h2 id="redactor-title">Python redactor for personally identifiable information (PII)</h2>
+      </div>
+      <div>
+        <p>I wanted a quick tool I could run from the folder I was working in, so I kept the interface simple. From the command line, I point the redactor at a PDF or a folder of PDFs and choose where to save the results.</p>
+        <p>It finds patterns such as email addresses and US phone numbers in text-based PDFs, writes redacted copies, and records the matches in a CSV log.</p>
+        <a class="text-link" href="https://github.com/al3xisblu3/pii_redact/tree/main/pii_redact">View code on GitHub</a>
+      </div>
+    </section>
+    <div class="profile-row">
+      <section id="about" class="section" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <p>I’m Alex Sichitiu, an Information Science student and varsity fencer at UNC–Chapel Hill. I’m interested in solutions engineering because I like building tools that make people’s lives easier. At Prometheus Group, I wrote customer-facing feature updates and release notes.</p>
+      </section>
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <address>
+          <a class="text-link" href="mailto:alex.sichitiu@gmail.com">alex.sichitiu@gmail.com</a>
+          <a class="text-link" href="https://www.linkedin.com/in/alexsichitiu/">LinkedIn</a>
+        </address>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
